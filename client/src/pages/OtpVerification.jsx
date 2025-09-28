@@ -37,7 +37,7 @@ const OtpVerification = () => {
       phone,
     };
     await axios
-      .post("http://localhost:4000/api/v1/user/otp-verification", data, {
+      .post(`${process.env.SERVER_URL}/api/v1/user/otp-verification`, data, {
         withCredentials: true,
         headers: { "Content-Type": "application/json" },
       })
@@ -68,7 +68,7 @@ const OtpVerification = () => {
       phone,
     };
     await axios
-      .post("http://localhost:4000/api/v1/user/otp-resend", payload, {
+      .post(`${process.env.SERVER_URL}/api/v1/user/otp-resend`, payload, {
         withCredentials: true,
         headers: { "Content-Type": "application/json" },
       })
